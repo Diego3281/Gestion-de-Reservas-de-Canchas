@@ -1,0 +1,771 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #d8d8d8; 
+    color: #000;
+}
+
+.container {
+    max-width: 1000px; 
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.navbar {
+    background-color: #000;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; 
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+
+.nav-links a:hover { 
+    color: #ffffff; 
+}
+
+.navbar .nav-links a.link-activo {
+    color: #00ff3c !important;
+    font-weight: bold;
+}
+
+.nav-links .btn-salir {
+    background-color: #e32626;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-align: center;
+    color: #fff;
+}
+
+.nav-links .btn-salir:hover { 
+    background-color: #9b1b1b; 
+}
+
+.menu-toggle {
+    display: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.user-info {
+    color: #fff;
+    font-size: 14px;
+    margin-left: 20px;
+    border-left: 2px solid #555;
+    padding-left: 35px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.user-rol {
+    color: #11ac35;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-blanca {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 4px; 
+    margin-bottom: 40px;
+}
+
+.header-reserva {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.header-reserva h2 {
+    font-size: 28px;
+    margin-bottom: 0; 
+}
+
+.icono-calendario {
+    width: 45px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 40px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 2px;
+}
+
+input:focus, select:focus{
+    outline: 2px solid #28a745;
+}
+
+.btn-guardar {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.5s ease;
+}
+
+.btn-guardar:hover{
+    background-color: #0d7223; 
+    box-shadow: 0 6px 15px rgba(21, 104, 40, 0.4); 
+}
+
+.btn-full { 
+    width: 100%; 
+    display: block; 
+    align-self: end;
+}
+
+.header-lista-reservas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.titulo-izquierdo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.botones-exportar {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-exportar {
+    padding: 10px 40px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 15px;
+    transition: all 0.5s ease;
+}
+
+.btn-pdf { 
+    background-color: #e32626; 
+}
+
+.btn-excel { 
+    background-color: #28a745; 
+}
+
+.btn-excel:hover{
+    background-color: #0d7223;
+}
+
+.btn-pdf:hover { 
+    background-color: #6f0e0e;
+}
+
+/* ==========================================
+   BARRA DE FILTROS EN DOS NIVELES
+   ========================================== */
+.barra-filtros-dos-niveles {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.nivel-atajos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ececec;
+}
+
+.label-atajos {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2b1b54;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pills-periodo {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pill-periodo {
+    background-color: #f0edf7;
+    color: #2b1b54;
+    border: 1px solid #d5cde8;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: none;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.pill-periodo:hover {
+    background-color: #e2dbf2;
+}
+
+.pill-periodo:focus,
+.pill-periodo:active {
+    outline: none;
+    box-shadow: none;
+}
+
+.pill-periodo.activo {
+    background-color: #2b1b54;
+    color: #ffffff;
+    border-color: #2b1b54;
+    box-shadow: none;
+}
+
+.nivel-controles {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.grupo-filtro {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 140px;
+}
+
+.grupo-filtro label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.grupo-filtro input, .grupo-filtro select {
+    padding: 10px;
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+}
+
+.grupo-filtro input:focus, .grupo-filtro select:focus {
+    outline: 2px solid #28a745;
+}
+
+.grupo-botones-filtro {
+    display: flex;
+    gap: 8px;
+    min-width: 190px;
+}
+
+.btn-filtrar {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+.btn-filtrar:hover { background-color: #0d7223; }
+
+.btn-limpiar {
+    background-color: #e32626;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    flex: 1;
+    font-size: 14px;
+}
+.btn-limpiar:hover { background-color: #9b1b1b; }
+
+.btn-filtrar i,
+.btn-limpiar i {
+    margin-right: 6px;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px; 
+    font-weight: bold;
+    transition: all 0.5s ease;
+    white-space: nowrap;
+}
+
+.btn-whatsapp:hover {
+    background-color: #0d7223; 
+}
+
+.sin-permisos{
+    color:#888;
+}
+
+/* ==========================================
+   EN ESCRITORIO: TABLA LIMPIA SIN BARRA EXTRA
+   ========================================== */
+.aviso-scroll-movil {
+    display: none;
+}
+
+.table-responsive-wrapper { 
+    width: 100%; 
+    overflow-x: visible; 
+    border-radius: 6px;
+    background-color: #ffffff;
+}
+
+.tabla-moderna { 
+    width: 100%; 
+    border-collapse: collapse; 
+    background-color: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.tabla-moderna thead th {
+    background-color: #2b1b54; 
+    color: white;
+    padding: 16px 10px;
+    font-size: 15px;
+}
+
+.tabla-moderna td { 
+    padding: 14px 10px; 
+    text-align: center; 
+    border-bottom: 1px solid #ccc;
+    font-size: 14.5px;
+}
+
+.tabla-moderna td.tabla-vacia {
+    text-align: center;
+    padding: 24px;
+    color: #666;
+    font-weight: 600;
+}
+
+.estado-pendiente {
+    color: #ef6c00;
+    font-weight: bold;
+}
+.estado-confirmado {
+    color: #2e7d32;
+    font-weight: bold;
+}
+.estado-pagado {
+    color: #1976d2;
+    font-weight: bold;
+}
+.estado-cancelado {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.acciones-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap; 
+}
+
+.btn-confirmar {
+    background-color: #2614c2;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: all 0.5s ease;
+}
+.btn-confirmar:hover { 
+    background-color: #1c1266; 
+}
+
+.btn-cancelar {
+    background-color: #f39c12;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: all 0.5s ease;
+}
+.btn-cancelar:hover { 
+    background-color: #c27d0c; 
+}
+
+.btn-cobrar {
+    background-color: #1976d2; 
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: all 0.5s ease;
+}
+.btn-cobrar:hover {
+    background-color: #115293;
+}
+
+.texto-pagado {
+    font-size: 13px;
+    font-weight: bold;
+    color: #1976d2;
+    white-space: nowrap;
+    padding: 8px 0;
+}
+
+.texto-cancelado {
+    font-size: 13px;
+    font-weight: bold;
+    color: #c62828;
+    white-space: nowrap;
+    padding: 8px 0;
+}
+
+.alerta {
+    max-width: 450px; 
+    margin: 0 auto 30px auto; 
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.alerta-exito {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alerta-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.asterisco {
+    color: #ff0000;
+    font-weight: bold;
+    margin-left: 3px;
+}
+
+.paginacion-wrapper { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 25px; 
+    padding-bottom: 20px; 
+}
+
+.btn-pag { 
+    display: inline-block; 
+    padding: 8px 14px; 
+    margin: 0; 
+    background-color: #f1f1f1; 
+    color: #333; 
+    text-decoration: none; 
+    border-radius: 5px; 
+    font-weight: bold; 
+    border: 1px solid #ccc; 
+    transition: all 0.5s ease; 
+}
+
+.btn-pag:hover { 
+    background-color: #ddd; 
+}
+
+.btn-pag.activo { 
+    background-color: #28a745; 
+    color: white; 
+    border-color: #28a745; 
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: flex-start; 
+        padding: 15px 20px;
+    }
+    
+    .menu-toggle {
+        display: block; 
+    }
+
+    .nav-links {
+        display: flex; 
+        flex-direction: column;
+        position: absolute;
+        top: 100%; 
+        left: 0;
+        width: 100%;
+        background-color: #000000;
+        gap: 15px;
+        z-index: 1000; 
+        max-height: 0;
+        padding: 0;
+        opacity: 0;
+        overflow: hidden; 
+        transition: all 0.4s ease-in-out; 
+    }
+
+    .nav-links.active {
+        max-height: 600px; 
+        padding: 20px 0;
+        padding-bottom: 30px; 
+        opacity: 1; 
+    }
+
+    .nav-links a {
+        padding: 10px 0;
+        width: 100%;
+        text-align: center; 
+    }
+
+    .user-info {
+        margin: 5px 0 10px 0;
+        padding: 15px 0;
+        border-left: none;
+        border-top: 1px solid #333;
+        border-bottom: 1px solid #333;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-links .btn-salir {
+        width: 50%;
+        margin: 10px auto 0 auto; 
+    }
+
+    .card-blanca {
+        padding: 25px 18px;
+        margin-bottom: 30px;
+    }
+
+    .form-grid { 
+        grid-template-columns: 1fr; 
+    }
+
+    .header-lista-reservas { 
+        flex-direction: column; 
+        gap: 15px; 
+        align-items: center; 
+    }
+
+    .botones-exportar {
+        width: 100%;
+    }
+
+    .btn-exportar { 
+        flex: 1;
+        text-align: center; 
+    }
+
+    .nivel-atajos {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .pills-periodo {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        width: 100%;
+    }
+
+    .pill-periodo {
+        width: 100%;
+        text-align: center;
+        padding: 10px 8px;
+    }
+
+    .nivel-controles {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .grupo-botones-filtro {
+        margin-top: 8px;
+    }
+
+    /* SOLO EN CELULAR: AVISO + BARRA HORIZONTAL SIEMPRE VISIBLE */
+    .aviso-scroll-movil {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background-color: #f4f2f8;
+        color: #2b1b54;
+        border: 1px solid #dcd5ec;
+        border-bottom: none;
+        border-radius: 6px 6px 0 0;
+        padding: 8px 12px;
+        font-size: 12.5px;
+        font-weight: 700;
+    }
+
+    .table-responsive-wrapper {
+        overflow-x: scroll !important;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 0 0 6px 6px;
+        border: 1px solid #dcd5ec;
+        background-color: #ffffff;
+    }
+
+    .tabla-moderna {
+        border-radius: 0;
+        overflow: visible;
+    }
+
+    .tabla-moderna thead th,
+    .tabla-moderna td {
+        padding: 14px 12px;
+        white-space: nowrap;
+    }
+
+    .tabla-moderna td.tabla-vacia {
+        text-align: left;
+    }
+
+    .table-responsive-wrapper::-webkit-scrollbar {
+        -webkit-appearance: none;
+        height: 10px;
+        display: block !important;
+    }
+
+    .table-responsive-wrapper::-webkit-scrollbar-track {
+        background: #eceaf4;
+    }
+
+    .table-responsive-wrapper::-webkit-scrollbar-thumb {
+        background-color: #2b1b54;
+        border-radius: 6px;
+        border: 2px solid #eceaf4;
+    }
+}
+
+/* ==========================================
+   BOTONES DE NAVEGACIÓN RESERVAS / HISTORIAL
+   ========================================== */
+.header-reserva-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.header-reserva-top .header-reserva {
+    margin-bottom: 0;
+}
+
+.barra-volver {
+    margin-bottom: 20px;
+}
+
+.btn-morado {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #2b1b54;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 11px 20px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-morado:hover {
+    background-color: #442e7a;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .header-reserva-top {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-morado {
+        width: 100%;
+        justify-content: center;
+    }
+}

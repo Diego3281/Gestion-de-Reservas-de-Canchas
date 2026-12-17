@@ -1,0 +1,346 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #036a19 0%, #020720 100%);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.reserva-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 720px;
+    padding: 50px 60px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+}
+
+.oculto {
+    display: none;
+}
+
+.tabs-canchas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    padding: 8px 18px;
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #000000;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.tab-btn:hover {
+    background-color: #e2e2e2;
+}
+
+.tab-btn.activo {
+    background-color: #2b1b54;
+    color: white;
+    border-color: #2b1b54;
+}
+
+.contenedor-lista-turnos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.mini-tarjeta-turno {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    border: 4px solid blue;
+    padding: 25px 35px;
+    border-radius: 8px;
+    transition: all 0.5s ease;
+}
+
+.mini-tarjeta-turno:hover {
+    border-color: #11ac35;
+}
+
+.mini-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mini-info strong {
+    font-size: 18px;
+    color: #000000;
+    text-transform: uppercase;
+}
+
+.mini-info span {
+    font-size: 15px;
+    color: #666;
+    font-weight: 600;
+}
+
+.btn-ver-detalle {
+    background-color: #11ac35;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.btn-ver-detalle:hover {
+    background-color: #0d7223;
+}
+
+.btn-como-link {
+    background: none;
+    border: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.contenedor-detalle {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tarjeta-fila {
+    background-color: #f2f2f2;
+    display: flex;
+    align-items: center;
+    border-radius: 6px;
+    overflow: hidden;
+    width: 100%;
+    height: 100px;
+}
+
+.cuadro-img {
+    background-color: #25D366;
+    width: 100px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.cuadro-img img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.info-texto {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    padding: 0 15px;
+    margin-right: 100px; 
+}
+
+.label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #777;
+    text-transform: uppercase;
+}
+
+.dato {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+}
+
+.footer-acciones {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.form-cancelar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.btn-cancelar {
+    background-color: #e60b0b;
+    color: white;
+    border: none;
+    height: 55px;
+    width: 100%;
+    max-width: 450px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.btn-cancelar:hover {
+    background-color: #6f0e0e; 
+}
+
+.link-volver {
+    margin-top: 25px;
+    color: #707070;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+
+.link-volver:hover {
+    color: #11ac35;
+    text-decoration: none;
+}
+
+.cuadro-img-error {
+    background-color: #cc0000; 
+    width: 100px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.cuadro-img-error img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.info-texto-error {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;  
+    padding: 0 15px;
+    margin-right: 100px;    
+}
+
+.dato-error {
+    font-size: 18px;
+    font-weight: bold;
+    color: #cc0000; 
+    text-align: center;
+}
+
+.error-msg-sub {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #777;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 600;
+    max-width: 450px;
+}
+
+.mensaje-filtro-vacio {
+    text-align: center;
+    color: #666;
+    margin: 20px 0;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .reserva-card { 
+        padding: 30px 25px; 
+    }
+
+    .info-texto, .info-texto-error { 
+        margin-right: 80px; 
+    }
+
+    .cuadro-img, .cuadro-img-error { 
+        width: 80px; 
+    }
+
+    .dato, .dato-error { 
+        font-size: 20px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjeta-fila { 
+        height: 85px; 
+    }
+
+    .cuadro-img, .cuadro-img-error { 
+        width: 65px; 
+    }
+
+    .cuadro-img img { 
+        width: 35px; 
+    }
+
+    .cuadro-img-error img { 
+        width: 65px;
+    }
+
+    .info-texto, .info-texto-error { 
+        margin-right: 65px; 
+        padding: 0 10px; 
+    }
+
+    .label { 
+        font-size: 12px; 
+    }
+
+    .dato, .dato-error { 
+        font-size: 17px; 
+    }
+
+    .btn-cancelar { 
+        height: 55px; 
+        font-size: 16px; 
+    }
+
+    .mini-tarjeta-turno {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .btn-ver-detalle {
+        width: 100%;
+        text-align: center;
+    }
+}
